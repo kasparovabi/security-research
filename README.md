@@ -33,6 +33,8 @@ Advisories published by the maintainers, with reporter credit accepted. Reports 
 
 | Published | Repository | Severity | Summary | Advisory | CVE |
 |---|---|---|---|---|---|
+| 2026-11-30 | [hashcat/hashcat](https://github.com/hashcat/hashcat) | Low | Rule line with no command makes --debug-mode write stack memory into the debug file and crash | [GHSA-5jmc-75x6-p4g2](https://github.com/hashcat/hashcat/security/advisories/GHSA-5jmc-75x6-p4g2) |  |
+| 2026-11-30 | [hashcat/hashcat](https://github.com/hashcat/hashcat) | High | The --restore command line can still break out of its quoting in fish and PowerShell (bypass of CVE-2026-68766 fix) | [GHSA-26fr-2x73-c3wr](https://github.com/hashcat/hashcat/security/advisories/GHSA-26fr-2x73-c3wr) |  |
 | 2026-11-24 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | Medium | Array-shaped run state bypasses the app:/user: scope filter from GHSA-chx5-hp6j-gv92 when allow_scoped_state_keys is enabled | [GHSA-4mp8-xf4q-8m7h](https://github.com/ag-ui-protocol/ag-ui/security/advisories/GHSA-4mp8-xf4q-8m7h) |  |
 | 2026-11-15 | [polterguy/magic](https://github.com/polterguy/magic) | High | Sign in link emailed by send-reset-password-link is built from the client supplied Origin header, leaking a root session token to an attacker chosen domain | [GHSA-5rxf-pwv4-5fm9](https://github.com/polterguy/magic/security/advisories/GHSA-5rxf-pwv4-5fm9) |  |
 | 2026-11-14 | [yvgude/lean-ctx](https://github.com/yvgude/lean-ctx) | High | Rule-file backups (init --agent, doctor --fix, uninstall) and the ctx_patch replace_symbol temp file follow symlinks out of a cloned repository in 3.12.4 and earlier | [GHSA-x992-2945-crwx](https://github.com/yvgude/lean-ctx/security/advisories/GHSA-x992-2945-crwx) |  |
@@ -54,7 +56,7 @@ Advisories published by the maintainers, with reporter credit accepted. Reports 
 | 2026-09-20 | [SylphxAI/anymd](https://github.com/SylphxAI/anymd) | Medium | Documented --allow-dir / MCP_PDF_ALLOWED_DIRS filesystem allowlist is not implemented in the pure-Rust server | [GHSA-qr3f-g5wf-225w](https://github.com/SylphxAI/anymd/security/advisories/GHSA-qr3f-g5wf-225w) |  |
 | 2026-09-17 | [Kronova-Intelligent-Systems/asset-intel-orchestration-engine](https://github.com/Kronova-Intelligent-Systems/asset-intel-orchestration-engine) | High | RLS policy on public.profiles grants the anon role unrestricted read, exposing user email | [GHSA-8h52-3cfj-cmrw](https://github.com/Kronova-Intelligent-Systems/asset-intel-orchestration-engine/security/advisories/GHSA-8h52-3cfj-cmrw) |  |
 
-Last synced: 2026-11-25
+Last synced: 2026-11-30
 <!-- ADVISORIES:BITIR -->
 
 <!-- MERGED:BASLA -->
