@@ -33,6 +33,8 @@ Advisories published by the maintainers, with reporter credit accepted. Reports 
 
 | Published | Repository | Severity | Summary | Advisory | CVE |
 |---|---|---|---|---|---|
+| 2026-12-04 | [libracoder/kiri](https://github.com/libracoder/kiri) | Medium | Network isolation leaks through DNS: --internal containers get names forwarded out, and other networks' names resolve through their gateway resolver | [GHSA-7x2g-c7pw-mpc6](https://github.com/libracoder/kiri/security/advisories/GHSA-7x2g-c7pw-mpc6) |  |
+| 2026-12-04 | [libracoder/kiri](https://github.com/libracoder/kiri) | Low | A container's dev.kiri.domain label can take over another container's *.kiri.localhost address in the router | [GHSA-875x-428w-x82p](https://github.com/libracoder/kiri/security/advisories/GHSA-875x-428w-x82p) |  |
 | 2026-12-01 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Medium | Intercept rules on a deferred custom tool or MCP tool never apply, because the ExecuteExtraTool call is matched on the wrapper name only | [GHSA-f7fv-h52r-8xj6](https://github.com/BaaRai/ARTEX/security/advisories/GHSA-f7fv-h52r-8xj6) |  |
 | 2026-11-30 | [electron/electron](https://github.com/electron/electron) | Medium | ASAR integrity validation can be bypassed on macOS | [GHSA-296p-m29w-w257](https://github.com/electron/electron/security/advisories/GHSA-296p-m29w-w257) |  |
 | 2026-11-30 | [hashcat/hashcat](https://github.com/hashcat/hashcat) | Low | Rule line with no command makes --debug-mode write stack memory into the debug file and crash | [GHSA-5jmc-75x6-p4g2](https://github.com/hashcat/hashcat/security/advisories/GHSA-5jmc-75x6-p4g2) |  |
@@ -58,7 +60,7 @@ Advisories published by the maintainers, with reporter credit accepted. Reports 
 | 2026-09-20 | [SylphxAI/anymd](https://github.com/SylphxAI/anymd) | Medium | Documented --allow-dir / MCP_PDF_ALLOWED_DIRS filesystem allowlist is not implemented in the pure-Rust server | [GHSA-qr3f-g5wf-225w](https://github.com/SylphxAI/anymd/security/advisories/GHSA-qr3f-g5wf-225w) |  |
 | 2026-09-17 | [Kronova-Intelligent-Systems/asset-intel-orchestration-engine](https://github.com/Kronova-Intelligent-Systems/asset-intel-orchestration-engine) | High | RLS policy on public.profiles grants the anon role unrestricted read, exposing user email | [GHSA-8h52-3cfj-cmrw](https://github.com/Kronova-Intelligent-Systems/asset-intel-orchestration-engine/security/advisories/GHSA-8h52-3cfj-cmrw) |  |
 
-Last synced: 2026-12-02
+Last synced: 2026-12-04
 <!-- ADVISORIES:BITIR -->
 
 <!-- MERGED:BASLA -->
