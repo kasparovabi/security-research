@@ -60,7 +60,7 @@ Advisories published by the maintainers, with reporter credit accepted. Reports 
 | 2026-09-20 | [SylphxAI/anymd](https://github.com/SylphxAI/anymd) | Medium | Documented --allow-dir / MCP_PDF_ALLOWED_DIRS filesystem allowlist is not implemented in the pure-Rust server | [GHSA-qr3f-g5wf-225w](https://github.com/SylphxAI/anymd/security/advisories/GHSA-qr3f-g5wf-225w) |  |
 | 2026-09-17 | [Kronova-Intelligent-Systems/asset-intel-orchestration-engine](https://github.com/Kronova-Intelligent-Systems/asset-intel-orchestration-engine) | High | RLS policy on public.profiles grants the anon role unrestricted read, exposing user email | [GHSA-8h52-3cfj-cmrw](https://github.com/Kronova-Intelligent-Systems/asset-intel-orchestration-engine/security/advisories/GHSA-8h52-3cfj-cmrw) |  |
 
-Last synced: 2026-12-04
+Last synced: 2026-12-05
 <!-- ADVISORIES:BITIR -->
 
 <!-- MERGED:BASLA -->
@@ -70,6 +70,7 @@ Pull requests merged by the maintainers of the projects below.
 
 | Merged | Repository | Change |
 |---|---|---|
+| 2026-12-05 | [mph-/lcapy](https://github.com/mph-/lcapy) | [Replace imghdr in doc/gallery.py so it runs on Python 3.13](https://github.com/mph-/lcapy/pull/174) |
 | 2026-11-24 | [Eudorajab1/jasmin_smsc_gui](https://github.com/Eudorajab1/jasmin_smsc_gui) | [README: install standard-telnetlib on Python 3.13](https://github.com/Eudorajab1/jasmin_smsc_gui/pull/11) |
 | 2026-11-23 | [Thomas-Baeckeroot/susanoo_WeatherStation](https://github.com/Thomas-Baeckeroot/susanoo_WeatherStation) | [Install legacy-cgi so the web server starts on Python 3.13](https://github.com/Thomas-Baeckeroot/susanoo_WeatherStation/pull/3) |
 | 2026-11-23 | [encode/django-rest-framework](https://github.com/encode/django-rest-framework) | [Return a 400 for JSON nested past the recursion limit](https://github.com/encode/django-rest-framework/pull/10114) |
