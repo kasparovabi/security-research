@@ -10,6 +10,7 @@ Contact: kasparovabi@gmail.com
 
 | Date | Vendor / Product | Severity | Title | Status |
 |---|---|---|---|---|
+| 2026-12-07 | libracoder / Kiri | CVSS 3.1 Medium | [The guest DNS resolver forwarded names out of --internal networks and answered other networks on their gateways](2026-12-kiri-dns-network-isolation.md) | Fixed in 0.3.0 ([GHSA-7x2g-c7pw-mpc6](https://github.com/libracoder/kiri/security/advisories/GHSA-7x2g-c7pw-mpc6)) |
 | 2026-11-30 | hashcat / hashcat | CVSS 3.1 High | [The --restore line could break its quoting in fish and PowerShell, and an empty rule leaked stack into the debug file](2026-11-hashcat-restore-quoting-and-debug-rule.md) | Fixed in 8.1.0 ([GHSA-26fr-2x73-c3wr](https://github.com/hashcat/hashcat/security/advisories/GHSA-26fr-2x73-c3wr), [GHSA-5jmc-75x6-p4g2](https://github.com/hashcat/hashcat/security/advisories/GHSA-5jmc-75x6-p4g2)) |
 | 2026-11-23 | AvaloniaUI / Avalonia | CVSS 3.1 Low | [A CF_DIB from the clipboard or a drop could make GDI read outside the buffer on Windows](2026-11-avalonia-cf-dib-clipboard-read.md) | Fixed in Avalonia.Win32 11.3.23 and 12.1.6 ([GHSA-x3fw-83fm-ggpp](https://github.com/AvaloniaUI/Avalonia/security/advisories/GHSA-x3fw-83fm-ggpp)) |
 | 2026-11-16 | polterguy / Magic | CVSS 3.1 High | [The emailed sign in link took its domain from the Origin header, so a root session token could go to an attacker's site](2026-11-magic-reset-link-origin.md) | Fixed in v24.4.23 ([GHSA-5rxf-pwv4-5fm9](https://github.com/polterguy/magic/security/advisories/GHSA-5rxf-pwv4-5fm9)) |
