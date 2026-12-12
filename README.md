@@ -61,7 +61,7 @@ Advisories published by the maintainers, with reporter credit accepted. Reports 
 | 2026-09-20 | [SylphxAI/anymd](https://github.com/SylphxAI/anymd) | Medium | Documented --allow-dir / MCP_PDF_ALLOWED_DIRS filesystem allowlist is not implemented in the pure-Rust server | [GHSA-qr3f-g5wf-225w](https://github.com/SylphxAI/anymd/security/advisories/GHSA-qr3f-g5wf-225w) |  |
 | 2026-09-17 | [Kronova-Intelligent-Systems/asset-intel-orchestration-engine](https://github.com/Kronova-Intelligent-Systems/asset-intel-orchestration-engine) | High | RLS policy on public.profiles grants the anon role unrestricted read, exposing user email | [GHSA-8h52-3cfj-cmrw](https://github.com/Kronova-Intelligent-Systems/asset-intel-orchestration-engine/security/advisories/GHSA-8h52-3cfj-cmrw) |  |
 
-Last synced: 2026-12-07
+Last synced: 2026-12-12
 <!-- ADVISORIES:BITIR -->
 
 <!-- MERGED:BASLA -->
@@ -71,6 +71,7 @@ Pull requests merged by the maintainers of the projects below.
 
 | Merged | Repository | Change |
 |---|---|---|
+| 2026-12-11 | [nanomq/nanomq](https://github.com/nanomq/nanomq) | [test: drop unused cgi and re.T imports from tls_v5_test.py](https://github.com/nanomq/nanomq/pull/2516) |
 | 2026-12-07 | [Jittor/jittor](https://github.com/Jittor/jittor) | [test: remove unused cgi import from test_unique.py](https://github.com/Jittor/jittor/pull/18499) |
 | 2026-12-05 | [mph-/lcapy](https://github.com/mph-/lcapy) | [Replace imghdr in doc/gallery.py so it runs on Python 3.13](https://github.com/mph-/lcapy/pull/174) |
 | 2026-11-24 | [Eudorajab1/jasmin_smsc_gui](https://github.com/Eudorajab1/jasmin_smsc_gui) | [README: install standard-telnetlib on Python 3.13](https://github.com/Eudorajab1/jasmin_smsc_gui/pull/11) |
