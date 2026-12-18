@@ -34,11 +34,12 @@ Advisories published by the maintainers, with reporter credit accepted. Reports 
 
 | Published | Repository | Severity | Summary | Advisory | CVE |
 |---|---|---|---|---|---|
+| 2026-12-17 | [stabgan/openrouter-mcp-multimodal](https://github.com/stabgan/openrouter-mcp-multimodal) | Medium | Path traversal via job_id in get_chat_completion_status reads files outside job sandbox | [GHSA-cc4g-q6g3-6549](https://github.com/stabgan/openrouter-mcp-multimodal/security/advisories/GHSA-cc4g-q6g3-6549) |  |
 | 2026-12-14 | [weave-os/router](https://github.com/weave-os/router) | Medium | Installer endpoint trust check (GHSA-w82m-mh93-g7jx fix) is bypassed on case-insensitive filesystems when the repo tracks .claude/Settings.json | [GHSA-69vw-hhgf-j4cv](https://github.com/weave-os/router/security/advisories/GHSA-69vw-hhgf-j4cv) |  |
 | 2026-12-04 | [libracoder/kiri](https://github.com/libracoder/kiri) | Medium | Network isolation leaks through DNS: --internal containers get names forwarded out, and other networks' names resolve through their gateway resolver | [GHSA-7x2g-c7pw-mpc6](https://github.com/libracoder/kiri/security/advisories/GHSA-7x2g-c7pw-mpc6) |  |
 | 2026-12-04 | [libracoder/kiri](https://github.com/libracoder/kiri) | Low | A container's dev.kiri.domain label can take over another container's *.kiri.localhost address in the router | [GHSA-875x-428w-x82p](https://github.com/libracoder/kiri/security/advisories/GHSA-875x-428w-x82p) |  |
 | 2026-12-01 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Medium | Intercept rules on a deferred custom tool or MCP tool never apply, because the ExecuteExtraTool call is matched on the wrapper name only | [GHSA-f7fv-h52r-8xj6](https://github.com/BaaRai/ARTEX/security/advisories/GHSA-f7fv-h52r-8xj6) |  |
-| 2026-11-30 | [electron/electron](https://github.com/electron/electron) | Medium | ASAR integrity validation can be bypassed on macOS | [GHSA-296p-m29w-w257](https://github.com/electron/electron/security/advisories/GHSA-296p-m29w-w257) |  |
+| 2026-11-30 | [electron/electron](https://github.com/electron/electron) | Medium | ASAR integrity validation can be bypassed on macOS | [GHSA-296p-m29w-w257](https://github.com/electron/electron/security/advisories/GHSA-296p-m29w-w257) | CVE-2026-154811 |
 | 2026-11-30 | [hashcat/hashcat](https://github.com/hashcat/hashcat) | Low | Rule line with no command makes --debug-mode write stack memory into the debug file and crash | [GHSA-5jmc-75x6-p4g2](https://github.com/hashcat/hashcat/security/advisories/GHSA-5jmc-75x6-p4g2) |  |
 | 2026-11-30 | [hashcat/hashcat](https://github.com/hashcat/hashcat) | High | The --restore command line can still break out of its quoting in fish and PowerShell (bypass of CVE-2026-68766 fix) | [GHSA-26fr-2x73-c3wr](https://github.com/hashcat/hashcat/security/advisories/GHSA-26fr-2x73-c3wr) |  |
 | 2026-11-24 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | Medium | Array-shaped run state bypasses the app:/user: scope filter from GHSA-chx5-hp6j-gv92 when allow_scoped_state_keys is enabled | [GHSA-4mp8-xf4q-8m7h](https://github.com/ag-ui-protocol/ag-ui/security/advisories/GHSA-4mp8-xf4q-8m7h) |  |
@@ -62,7 +63,9 @@ Advisories published by the maintainers, with reporter credit accepted. Reports 
 | 2026-09-20 | [SylphxAI/anymd](https://github.com/SylphxAI/anymd) | Medium | Documented --allow-dir / MCP_PDF_ALLOWED_DIRS filesystem allowlist is not implemented in the pure-Rust server | [GHSA-qr3f-g5wf-225w](https://github.com/SylphxAI/anymd/security/advisories/GHSA-qr3f-g5wf-225w) |  |
 | 2026-09-17 | [Kronova-Intelligent-Systems/asset-intel-orchestration-engine](https://github.com/Kronova-Intelligent-Systems/asset-intel-orchestration-engine) | High | RLS policy on public.profiles grants the anon role unrestricted read, exposing user email | [GHSA-8h52-3cfj-cmrw](https://github.com/Kronova-Intelligent-Systems/asset-intel-orchestration-engine/security/advisories/GHSA-8h52-3cfj-cmrw) |  |
 
-Last synced: 2026-12-15
+28 advisories, 1 with a CVE ID.
+
+Last synced: 2026-12-18
 <!-- ADVISORIES:BITIR -->
 
 <!-- MERGED:BASLA -->
