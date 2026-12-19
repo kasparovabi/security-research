@@ -34,6 +34,8 @@ Advisories published by the maintainers, with reporter credit accepted. Reports 
 
 | Published | Repository | Severity | Summary | Advisory | CVE |
 |---|---|---|---|---|---|
+| 2026-12-18 | [AvaloniaUI/Avalonia](https://github.com/AvaloniaUI/Avalonia) | Medium | Avalonia.Browser launcher runs javascript: URIs in the app's origin | [GHSA-mw7g-69rw-4282](https://github.com/AvaloniaUI/Avalonia/security/advisories/GHSA-mw7g-69rw-4282) |  |
+| 2026-12-18 | [jundot/omlx](https://github.com/jundot/omlx) | High | Any web page can claim the first admin API key of a default oMLX server | [GHSA-fg8r-qhxx-w47c](https://github.com/jundot/omlx/security/advisories/GHSA-fg8r-qhxx-w47c) |  |
 | 2026-12-17 | [stabgan/openrouter-mcp-multimodal](https://github.com/stabgan/openrouter-mcp-multimodal) | Medium | Path traversal via job_id in get_chat_completion_status reads files outside job sandbox | [GHSA-cc4g-q6g3-6549](https://github.com/stabgan/openrouter-mcp-multimodal/security/advisories/GHSA-cc4g-q6g3-6549) |  |
 | 2026-12-14 | [weave-os/router](https://github.com/weave-os/router) | Medium | Installer endpoint trust check (GHSA-w82m-mh93-g7jx fix) is bypassed on case-insensitive filesystems when the repo tracks .claude/Settings.json | [GHSA-69vw-hhgf-j4cv](https://github.com/weave-os/router/security/advisories/GHSA-69vw-hhgf-j4cv) |  |
 | 2026-12-04 | [libracoder/kiri](https://github.com/libracoder/kiri) | Medium | Network isolation leaks through DNS: --internal containers get names forwarded out, and other networks' names resolve through their gateway resolver | [GHSA-7x2g-c7pw-mpc6](https://github.com/libracoder/kiri/security/advisories/GHSA-7x2g-c7pw-mpc6) |  |
@@ -63,9 +65,9 @@ Advisories published by the maintainers, with reporter credit accepted. Reports 
 | 2026-09-20 | [SylphxAI/anymd](https://github.com/SylphxAI/anymd) | Medium | Documented --allow-dir / MCP_PDF_ALLOWED_DIRS filesystem allowlist is not implemented in the pure-Rust server | [GHSA-qr3f-g5wf-225w](https://github.com/SylphxAI/anymd/security/advisories/GHSA-qr3f-g5wf-225w) |  |
 | 2026-09-17 | [Kronova-Intelligent-Systems/asset-intel-orchestration-engine](https://github.com/Kronova-Intelligent-Systems/asset-intel-orchestration-engine) | High | RLS policy on public.profiles grants the anon role unrestricted read, exposing user email | [GHSA-8h52-3cfj-cmrw](https://github.com/Kronova-Intelligent-Systems/asset-intel-orchestration-engine/security/advisories/GHSA-8h52-3cfj-cmrw) |  |
 
-28 advisories, 1 with a CVE ID.
+30 advisories, 1 with a CVE ID.
 
-Last synced: 2026-12-18
+Last synced: 2026-12-19
 <!-- ADVISORIES:BITIR -->
 
 <!-- MERGED:BASLA -->
@@ -75,6 +77,7 @@ Pull requests merged by the maintainers of the projects below.
 
 | Merged | Repository | Change |
 |---|---|---|
+| 2026-12-18 | [7h30th3r0n3/Raspyjack](https://github.com/7h30th3r0n3/Raspyjack) | [fix(responder): use shlex.quote in Icmp-Redirect.py (pipes is gone in Python 3.13)](https://github.com/7h30th3r0n3/Raspyjack/pull/125) |
 | 2026-12-13 | [erlyaws/yaws](https://github.com/erlyaws/yaws) | [www/cgi-bin/foo.py: remove unused cgi import](https://github.com/erlyaws/yaws/pull/516) |
 | 2026-12-11 | [nanomq/nanomq](https://github.com/nanomq/nanomq) | [test: drop unused cgi and re.T imports from tls_v5_test.py](https://github.com/nanomq/nanomq/pull/2516) |
 | 2026-12-07 | [Jittor/jittor](https://github.com/Jittor/jittor) | [test: remove unused cgi import from test_unique.py](https://github.com/Jittor/jittor/pull/18499) |
