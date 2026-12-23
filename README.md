@@ -69,11 +69,11 @@ Advisories published by the maintainers, with reporter credit accepted. Reports 
 | 2026-10-19 | [GuyMannDude/mnemo-cortex](https://github.com/GuyMannDude/mnemo-cortex) | High | Default CORS allow_origins wildcard on unauthenticated loopback server allows cross-origin data exfiltration and state mutation | [GHSA-682p-grrx-wrwg](https://github.com/GuyMannDude/mnemo-cortex/security/advisories/GHSA-682p-grrx-wrwg) |  |
 | 2026-10-17 | [devantler-tech/ksail](https://github.com/devantler-tech/ksail) | Medium | Local web UI accepts read requests from any Host, letting a DNS rebinding page read cluster Secrets | [GHSA-g57x-rm7r-hf26](https://github.com/devantler-tech/ksail/security/advisories/GHSA-g57x-rm7r-hf26) |  |
 | 2026-10-09 | [embedded-society/altium-designer-mcp](https://github.com/embedded-society/altium-designer-mcp) | Medium | Unbounded allocation from attacker-controlled count fields in the Altium library parsers aborts the MCP server (DoS) | [GHSA-p2qw-h8m7-5x69](https://github.com/embedded-society/altium-designer-mcp/security/advisories/GHSA-p2qw-h8m7-5x69) |  |
-| 2026-09-30 | [clidey/whodb](https://github.com/clidey/whodb) | Medium | Read-only mode and the write-approval gate are bypassed by SELECT ... INTO | [GHSA-pvf2-6h4x-r24j](https://github.com/clidey/whodb/security/advisories/GHSA-pvf2-6h4x-r24j) |  |
+| 2026-09-30 | [clidey/whodb](https://github.com/clidey/whodb) | Medium | Read-only mode and the write-approval gate are bypassed by SELECT ... INTO | [GHSA-pvf2-6h4x-r24j](https://github.com/clidey/whodb/security/advisories/GHSA-pvf2-6h4x-r24j) | CVE-2026-138032 |
 | 2026-09-20 | [SylphxAI/anymd](https://github.com/SylphxAI/anymd) | Medium | Documented --allow-dir / MCP_PDF_ALLOWED_DIRS filesystem allowlist is not implemented in the pure-Rust server | [GHSA-qr3f-g5wf-225w](https://github.com/SylphxAI/anymd/security/advisories/GHSA-qr3f-g5wf-225w) |  |
 | 2026-09-17 | [Kronova-Intelligent-Systems/asset-intel-orchestration-engine](https://github.com/Kronova-Intelligent-Systems/asset-intel-orchestration-engine) | High | RLS policy on public.profiles grants the anon role unrestricted read, exposing user email | [GHSA-8h52-3cfj-cmrw](https://github.com/Kronova-Intelligent-Systems/asset-intel-orchestration-engine/security/advisories/GHSA-8h52-3cfj-cmrw) |  |
 
-30 advisories, 1 with a CVE ID.
+30 advisories, 2 with a CVE ID.
 
 Last synced: 2026-12-23
 <!-- ADVISORIES:BITIR -->
@@ -85,6 +85,7 @@ Pull requests merged by the maintainers of the projects below.
 
 | Merged | Repository | Change |
 |---|---|---|
+| 2026-12-23 | [ai4s-research/awesome-text-to-speech](https://github.com/ai4s-research/awesome-text-to-speech) | [Add drama-3-tr (Drama 3 in Turkish on one 16 GB GPU) to Multilingual & Low-resource TTS](https://github.com/ai4s-research/awesome-text-to-speech/pull/12) |
 | 2026-12-23 | [LLMSecurity/awesome-agent-skills-security](https://github.com/LLMSecurity/awesome-agent-skills-security) | [Add lean-ctx provider trust write-up to Industry Reports & Blog Posts](https://github.com/LLMSecurity/awesome-agent-skills-security/pull/192) |
 | 2026-12-23 | [sihyeong/Awesome-LLM-Inference-Engine](https://github.com/sihyeong/Awesome-LLM-Inference-Engine) | [Add drama-3-tr to Open Source Inference Engines](https://github.com/sihyeong/Awesome-LLM-Inference-Engine/pull/56) |
 | 2026-12-22 | [giovannism20/awesome-supabase](https://github.com/giovannism20/awesome-supabase) | [Add Supabase RLS Semgrep rules to Tools and Extensions](https://github.com/giovannism20/awesome-supabase/pull/76) |
@@ -130,7 +131,7 @@ Pull requests merged by the maintainers of the projects below.
 | 2026-08-20 | [NeoLabHQ/context-engineering-kit](https://github.com/NeoLabHQ/context-engineering-kit) | [Update the retired model id in the create-command example](https://github.com/NeoLabHQ/context-engineering-kit/pull/105) |
 | 2026-08-20 | [TanStack/ai](https://github.com/TanStack/ai) | [Update retired Claude model ids in code-mode-snippets and ai-solid](https://github.com/TanStack/ai/pull/1165) |
 | 2026-08-19 | [posit-dev/pointblank](https://github.com/posit-dev/pointblank) | [Update retired Anthropic model ids in the skills docs](https://github.com/posit-dev/pointblank/pull/423) |
-| 2026-08-16 | [athola/claude-night-market](https://github.com/athola/claude-night-market) | [docs: update retired model id in the SDK integration example](https://github.com/athola/claude-night-market/pull/659) |
+| 2026-08-16 | [athola/night-market-flow](https://github.com/athola/night-market-flow) | [docs: update retired model id in the SDK integration example](https://github.com/athola/night-market-flow/pull/659) |
 | 2026-08-10 | [enuno/unifi-mcp-server](https://github.com/enuno/unifi-mcp-server) | [chore: update retired Claude model ids in workflows and mcp-builder skill](https://github.com/enuno/unifi-mcp-server/pull/111) |
 | 2026-08-09 | [vitali87/code-graph-rag](https://github.com/vitali87/code-graph-rag) | [chore: update retired Claude model ids in server.json and review workflow](https://github.com/vitali87/code-graph-rag/pull/1067) |
 | 2026-08-04 | [mengxi-ream/read-frog](https://github.com/mengxi-ream/read-frog) | [docs: update retired Claude model ids in add-provider command](https://github.com/mengxi-ream/read-frog/pull/2035) |
