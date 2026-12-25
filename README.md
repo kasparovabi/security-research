@@ -75,7 +75,7 @@ Advisories published by the maintainers, with reporter credit accepted. Reports 
 
 30 advisories, 2 with a CVE ID.
 
-Last synced: 2026-12-23
+Last synced: 2026-12-25
 <!-- ADVISORIES:BITIR -->
 
 <!-- MERGED:BASLA -->
@@ -85,6 +85,7 @@ Pull requests merged by the maintainers of the projects below.
 
 | Merged | Repository | Change |
 |---|---|---|
+| 2026-12-24 | [rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) | [Add claude-audit-20 to Community Skills, placed by star count (1)](https://github.com/rohitg00/awesome-claude-code-toolkit/pull/1276) |
 | 2026-12-23 | [ai4s-research/awesome-text-to-speech](https://github.com/ai4s-research/awesome-text-to-speech) | [Add drama-3-tr (Drama 3 in Turkish on one 16 GB GPU) to Multilingual & Low-resource TTS](https://github.com/ai4s-research/awesome-text-to-speech/pull/12) |
 | 2026-12-23 | [LLMSecurity/awesome-agent-skills-security](https://github.com/LLMSecurity/awesome-agent-skills-security) | [Add lean-ctx provider trust write-up to Industry Reports & Blog Posts](https://github.com/LLMSecurity/awesome-agent-skills-security/pull/192) |
 | 2026-12-23 | [sihyeong/Awesome-LLM-Inference-Engine](https://github.com/sihyeong/Awesome-LLM-Inference-Engine) | [Add drama-3-tr to Open Source Inference Engines](https://github.com/sihyeong/Awesome-LLM-Inference-Engine/pull/56) |
